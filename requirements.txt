@@ -1,0 +1,9 @@
+python-docx
+pytesseract
+pdf2image
+weasyprint
+markdown
+click
+GitPython
+google-generativeai
+python-dotenv
