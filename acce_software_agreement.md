@@ -1,2 +1,2 @@
-# AGREEMENT
-This is **vital** content.
+# CONTRACT
+Clause 1: Content.
